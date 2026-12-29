@@ -1,6 +1,6 @@
 const responses = Object.freeze({
   whoami: "Anes Mehai — Software Engineer. +5 years building secure, dependable software, including federal systems.",
-  impact: "Federal modernization, Java-based MFA, and production systems. Explore Professional Career for the roles and engineering decisions behind the work.",
+  impact: "Struts-to-Spring modernization, MFA integration using existing authentication components, mobile features, and cloud delivery. Explore Experience for the work behind these results.",
   approach: "Understand the problem → define boundaries → build focused components → verify behavior → ship and observe. Keep interfaces clear and changes testable.",
   skills: "Java · Spring Boot · REST APIs · SQL\nJavaScript · React · HTML · CSS\nLinux · CI/CD · Jenkins · AWS · GCP · Docker",
   help: "Available commands: whoami, impact, approach, skills, help. This demo runs locally in your browser.",

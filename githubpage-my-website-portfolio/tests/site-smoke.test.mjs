@@ -52,7 +52,7 @@ assert.match(html, /id="visitor-name"/);
 assert.match(html, /data-matrix-skip/);
 assert.match(html, /<meta name="theme-color" content="#f5f8f6" \/>/);
 assert.match(html, /Software engineer\.\s*<span>Built for production\.<\/span>/);
-assert.match(html, /I’m Anes Mehai\. I turn complex requirements into secure, maintainable/);
+assert.match(html, /I’m Anes Mehai\. I build Java and Spring backends, web and mobile/);
 assert.match(html, /I work across requirements,\s*system design, full-stack implementation/);
 assert.match(html, /AI-assisted development/);
 assert.match(html, /secure, scalable, production-grade federal systems/);
@@ -75,7 +75,7 @@ assert.match(html, /<li>5\+ years of experience<\/li>/);
 assert.match(html, /data-overview-transcript/);
 assert.equal((html.match(/data-typing-line/g) || []).length, 9);
 assert.match(html, /Anes Mehai — Software Engineer/);
-assert.match(html, /"focus"<\/span>: "federal systems · modernization · security"/);
+assert.match(html, /"focus"<\/span>: "Java backends · full stack · cloud delivery"/);
 assert.match(html, /Java · Spring Boot · REST APIs · SQL/);
 assert.match(html, /JavaScript · React · HTML · CSS/);
 assert.match(html, /DevOps · Linux · CI\/CD Pipelines · Jenkins · AWS · GCP · Docker/);
@@ -93,8 +93,8 @@ assert.match(html, /status --availability/);
 assert.match(html, /ready to build systems that serve people/);
 assert.match(html, /legacy modernization/);
 assert.match(html, /Struts-to-Spring modernization/);
-assert.match(html, /Engineered and integrated a Java-based MFA workflow for sensitive federal systems/);
-assert.match(html, /My experience spans federal application delivery, legacy modernization/);
+assert.match(html, /integrated MFA using existing authentication components/);
+assert.match(html, /My experience spans federal application delivery, Struts-to-Spring modernization/);
 assert.match(html, /src="portfolio\/assets\/img\/ppic-672\.jpg"/);
 assert.match(html, /portfolio\/assets\/img\/ppic\.jpg 1344w/);
 assert.match(html, /loading="lazy"/);
@@ -266,12 +266,12 @@ assert.match(heroPrototypeHtml, /href="tel:\+12406606158"/);
 assert.match(heroPrototypeHtml, />\s*\(240\) 660-6158\s*<\/a>/);
 assert.match(
   heroPrototypeHtml,
-  /href="portfolio\/assets\/files\/Anes-Mehai-SWE-2025-Resume\.pdf"/,
+  /href="portfolio\/assets\/files\/Anes-Mehai-Resume\.pdf"/,
 );
 assert.match(heroPrototypeHtml, /download="Anes-Mehai-Resume\.pdf"/);
 assertLocalReferencesExist("hero-prototype.html", heroPrototypeHtml);
 assert.ok(
-  existsSync(join(root, "portfolio/assets/files/Anes-Mehai-SWE-2025-Resume.pdf")),
+  existsSync(join(root, "portfolio/assets/files/Anes-Mehai-Resume.pdf")),
   "Missing downloadable resume",
 );
 assert.match(heroPrototypeCss, /prefers-reduced-motion/);
